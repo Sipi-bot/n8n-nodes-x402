@@ -1,0 +1,55 @@
+{
+  "name": "n8n-nodes-x402",
+  "version": "0.1.0",
+  "description": "n8n community node to call HTTP 402 (x402) paid APIs with automatic EIP-3009 USDC payment signing and spend caps",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "x402",
+    "http-402",
+    "usdc",
+    "base",
+    "ai-agents",
+    "micropayments"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/Sipi-bot/n8n-nodes-x402",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sipi-bot/n8n-nodes-x402.git"
+  },
+  "author": {
+    "name": "Sipiteno Ltd",
+    "email": "sales@sipiteno.com",
+    "url": "https://sipiteno.com"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/X402WalletApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/X402Request/X402Request.node.js"
+    ]
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "n8n-workflow": "^1.70.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
