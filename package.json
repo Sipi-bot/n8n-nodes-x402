@@ -1,5 +1,5 @@
 {
-  "name": "n8n-nodes-x402",
+  "name": "@sipiteno/n8n-nodes-x402",
   "version": "0.1.0",
   "description": "n8n community node to call HTTP 402 (x402) paid APIs with automatic EIP-3009 USDC payment signing and spend caps",
   "keywords": [

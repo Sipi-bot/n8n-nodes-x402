@@ -1,4 +1,4 @@
-# n8n-nodes-x402
+# @sipiteno/n8n-nodes-x402
 
 An n8n community node that calls **HTTP 402 (x402)** paid APIs directly from n8n workflows — handling the 402 challenge, enforcing a hard per-request USD spend cap, signing an EIP-3009 USDC `TransferWithAuthorization` with your n8n-encrypted wallet credential, and retrying once.
 
@@ -13,7 +13,20 @@ Built by [Sipiteno](https://sipiteno.com) so any n8n workflow can pay x402 endpo
 
 ## Installation
 
-> **Note:** This package is not yet published to npm. Install from GitHub or build locally until the npm release is published.
+On self-hosted n8n, go to **Settings → Community Nodes → Install** and enter:
+
+```text
+@sipiteno/n8n-nodes-x402
+```
+
+Or install it manually:
+
+```bash
+cd ~/.n8n/nodes
+npm install @sipiteno/n8n-nodes-x402
+```
+
+To install from GitHub or build locally:
 
 ```bash
 git clone https://github.com/Sipi-bot/n8n-nodes-x402.git
@@ -26,7 +39,7 @@ To load in a self-hosted n8n instance:
 ```bash
 npm pack
 # Inside your ~/.n8n/custom directory:
-npm install /path/to/n8n-nodes-x402-0.1.0.tgz
+npm install /path/to/sipiteno-n8n-nodes-x402-0.1.0.tgz
 ```
 
 ## Credentials
